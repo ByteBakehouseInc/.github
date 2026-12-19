@@ -1,6 +1,14 @@
-# ByteBakehouseInc
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner.jpeg" alt="ByteBakehouse Inc." width="100%">
+</p>
 
-Open-source projects maintained under this organization.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/logo.jpeg" alt="ByteBakehouse Inc. logo" width="160">
+</p>
+
+# Bytebakehouse Inc
+
+A private software house. The projects published here are open source.
 
 ## PyFLP Community
 
