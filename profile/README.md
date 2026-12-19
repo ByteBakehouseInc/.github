@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-dark.png">
-    <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-light.png" alt="Bytebakehouse Inc." width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-dark.png?v=3">
+    <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-light.png?v=3" alt="Bytebakehouse Inc." width="520">
   </picture>
 </p>
 
