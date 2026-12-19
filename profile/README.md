@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner.jpeg" alt="ByteBakehouse Inc." width="100%">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/logo.jpeg" alt="ByteBakehouse Inc. logo" width="160">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-dark.png">
+    <img src="https://raw.githubusercontent.com/ByteBakehouseInc/.github/main/profile/assets/banner-light.png" alt="Bytebakehouse Inc." width="520">
+  </picture>
 </p>
 
 # Bytebakehouse Inc
